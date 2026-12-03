@@ -3,7 +3,7 @@
  * Plugin Name: Sale Restriction Pro
  * Plugin URI:  https://github.com/woocommerce/sale-restriction-pro
  * Description: Sistema centralizado de reglas de restricción de venta por país (Producto > Marca > Categoría > Etiquetas), visibilidad de catálogo, pasarelas de pago y límites físicos para WooCommerce.
- * Version:     1.2.2
+ * Version:     1.2.3
  * Author:      Sale Restriction Pro Team
  * Author URI:  https://woocommerce.com
  * Text Domain: sale-restriction-pro
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Constantes del plugin.
-define( 'SRP_VERSION', '1.2.2' );
+define( 'SRP_VERSION', '1.2.3' );
 define( 'SRP_PLUGIN_FILE', __FILE__ );
 define( 'SRP_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'SRP_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
